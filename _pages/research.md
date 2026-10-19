@@ -22,11 +22,11 @@ My book manuscript, ***Domesticating the International***, argues that US federa
 
 "Information Clearinghouse: Market Implications of US Judicial Decisions"
 
-"Default Dynamics: The Influence of Regime Type on Default Choice"
-
-"Borrowed Credibility: Fiscal Stress, Democracy, and Signaling in Sovereign Green Bond Markets"
-
 "Labels Without Leverage: How Development Banks Grew Green Debt Without Changing What They Lend"
+
+"Quiet Codes and Loud Laws: Rule-Making Venues and Corporate Reform in Japan and Korea"
+
+"Default Dynamics: The Influence of Regime Type on Default Choice"
 
 ## In Progress
 

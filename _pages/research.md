@@ -15,7 +15,7 @@ My book manuscript, ***Domesticating the International***, argues that US federa
 
 ["Democracy, Debt, and the Bench: Political Ideology in Sovereign Immunity Cases."](https://doi.org/10.1017/S0020818326101398) *International Organization,* 2026. 80(3):569-601.
 
-"When Firms Lead States: Financial Intermediaries and the Politics of Sovereign Green Bond Issuance." Accepted at *International Organization*.
+["When Firms Lead States: Financial Intermediaries and the Politics of Sovereign Green Bond Issuance."](http://doi.org/doi:10.1017/S0020818326101507)  *International Organization,* 2026. 80(4):979-1005. 
 
 
 ## Working Papers
@@ -24,7 +24,7 @@ My book manuscript, ***Domesticating the International***, argues that US federa
 
 "Labels Without Leverage: How Development Banks Grew Green Debt Without Changing What They Lend"
 
-"Quiet Codes and Loud Laws: Rule-Making Venues and Corporate Reform in Japan and Korea"
+["Quiet Codes and Loud Laws: Rule-Making Venues and Corporate Reform in Japan and Korea"](https://www.dropbox.com/scl/fi/io2vz3fj08cc7f98yek4d/JapanKorea.pdf?rlkey=tyu924vr0b6l6370ezrwlsqov&st=5pcwo5ry&dl=0)
 
 "Default Dynamics: The Influence of Regime Type on Default Choice"
 

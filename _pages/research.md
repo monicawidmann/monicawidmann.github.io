@@ -13,9 +13,9 @@ My book manuscript, ***Domesticating the International***, argues that US federa
 
 ## Publications
 
-["Democracy, Debt, and the Bench: Political Ideology in Sovereign Immunity Cases."](https://doi.org/10.1017/S0020818326101398) *International Organization,* 2026. 80(3):569-601.
+["Democracy, Debt, and the Bench: Political Ideology in Sovereign Immunity Cases."](https://doi.org/10.1017/S0020818326101398) *International Organization,* 2026. 80(3):569--601.
 
-["When Firms Lead States: Financial Intermediaries and the Politics of Sovereign Green Bond Issuance."](http://doi.org/doi:10.1017/S0020818326101507)  *International Organization,* 2026. 80(4):979-1005. 
+["When Firms Lead States: Financial Intermediaries and the Politics of Sovereign Green Bond Issuance."](http://doi.org/doi:10.1017/S0020818326101507)  *International Organization,* 2026. 80(4):979--1005. 
 
 
 ## Working Papers

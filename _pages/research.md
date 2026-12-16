@@ -22,7 +22,7 @@ My book manuscript, ***Domesticating the International***, argues that US federa
 
 "Information Clearinghouse: Market Implications of US Judicial Decisions"
 
-["Labels Without Leverage: How Development Banks Grew Green Debt Without Changing What They Lend"](https://www.dropbox.com/scl/fi/67uaowgdbhnybgag12tea/Green_IOs.pdf?rlkey=fi3s6lt44lbttsg5q9dff8p7o&st=5zy98wiz&dl=0)
+["Labels Without Leverage: How Development Banks Change the Label, Not the Lending"](https://www.dropbox.com/scl/fi/67uaowgdbhnybgag12tea/Green_IOs.pdf?rlkey=fi3s6lt44lbttsg5q9dff8p7o&st=5zy98wiz&dl=0)
 
 ["Quiet Codes and Loud Laws: Rule-Making Venues and Corporate Reform in Japan and Korea"](https://www.dropbox.com/scl/fi/io2vz3fj08cc7f98yek4d/JapanKorea.pdf?rlkey=tyu924vr0b6l6370ezrwlsqov&st=5pcwo5ry&dl=0)
 
